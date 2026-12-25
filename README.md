@@ -1,8 +1,8 @@
 # Thanh Van Nguyen
 
-*Civil Infrastructure Engineer & Open-Source Tooling Developer — Bridging Autodesk Civil 3D / BIM with AI & MCP*
+*Surveying Engineer & Open-Source Tooling Developer — Bridging Autodesk Civil 3D & Geomatics with AI & MCP*
 
-> *Tiếng Việt:* Kỹ sư hạ tầng & phát triển công cụ mã nguồn mở tự động hóa **Autodesk Civil 3D / BIM** kết hợp **AI & Model Context Protocol (MCP)**.
+> *Tiếng Việt:* Kỹ sư Trắc địa & phát triển công cụ mã nguồn mở tự động hóa **Autodesk Civil 3D / Trắc địa** kết hợp **AI & Model Context Protocol (MCP)**.
 
 [![Civil 3D MCP Server](https://raw.githubusercontent.com/thanhvannguyendiy-tech/civil3d-mcp-server/main/docs/social-preview.png)](https://github.com/thanhvannguyendiy-tech/civil3d-mcp-server)
 
@@ -27,15 +27,15 @@ A local-first **Model Context Protocol (MCP)** server and in-process **.NET Fram
 
 ## Core Focus & Stack
 
-| CAD / Civil / BIM | AI / Systems Tooling |
+| Surveying / Civil 3D / CAD | AI / Systems Tooling |
 |---|---|
-| Autodesk Civil 3D .NET API (`AeccDbMgd`) | Model Context Protocol (MCP) |
-| AutoCAD (`accoremgd`, `acdbmgd`, `acmgd`) | Node.js (ESM) & `zod` |
-| AutoLISP / Visual LISP | C# / .NET Framework 4.8 (`.NET 8` planned) |
-| Surveying & Earthwork Workflows | PowerShell & GitHub Actions CI |
+| Engineering & Topographic Surveying (COGO / Geodesy) | Model Context Protocol (MCP) |
+| Autodesk Civil 3D .NET API (`AeccDbMgd`) | Node.js (ESM) & `zod` |
+| AutoCAD (`accoremgd`, `acdbmgd`, `acmgd`) | C# / .NET Framework 4.8 (`.NET 8` planned) |
+| AutoLISP / Visual LISP & Earthwork Workflows | PowerShell & GitHub Actions CI |
 
 ---
 
 ## Collaborate & Feedback
 
-Using **Civil 3D 2023–2024** with Claude Code, Claude Desktop, or Cursor? Feel free to open an issue or join [GitHub Discussions](https://github.com/thanhvannguyendiy-tech/civil3d-mcp-server/discussions) to share compatibility feedback, AutoLISP helpers, or workflow ideas.
+Using **Civil 3D 2023–2024** for surveying or civil design with Claude Code, Claude Desktop, or Cursor? Feel free to open an issue or join [GitHub Discussions](https://github.com/thanhvannguyendiy-tech/civil3d-mcp-server/discussions) to share compatibility feedback, AutoLISP helpers, or workflow ideas.
