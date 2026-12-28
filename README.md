@@ -18,16 +18,17 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/thanhvannguyendiy-tech/civil3d-mcp-server/blob/main/LICENSE)
 
 Local-first MCP server & in-process `.NET Framework 4.8` bridge for **Autodesk Civil 3D 2022–2024** (`127.0.0.1:18765`).
-- **36 native tools & 2 live resources:** COGO points, point groups, TIN/volume surfaces, alignments, EG/FG profiles, corridors, pipe networks, feature lines, AutoLISP, and viewport PNG capture.
+- **36 native tools & 2 live resources:** COGO points, point groups, TIN/volume surfaces, alignments, EG/FG profiles, corridors, pipe networks, feature lines, AutoLISP, CSV point import, geometry takeoff, and viewport PNG capture.
 - **Production safety layers:** MCP `ToolAnnotations`, `CIVIL3D_MCP_READ_ONLY`, `dryRun` preview, live `INSUNITS`/`CoordinateSystemCode` checks, and `EN`/`NE` surveying axis auto-swap.
 
-### 2. [`autocad-mcp-server`](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server) — *Pure AutoCAD (18 Tools, Zero Civil 3D)*
+### 2. [`autocad-mcp-server`](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server) — *Pure AutoCAD (20 Tools, Zero Civil 3D)*
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-e11d48)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/releases/tag/v1.0.0)
+[![Release](https://img.shields.io/badge/Release-v1.1.0-e11d48)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/releases/tag/v1.1.0)
+[![CI](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/blob/main/LICENSE)
 
 Lightweight pure-AutoCAD MCP server & `.NET Framework 4.8` bridge referencing only **`accoremgd` / `acdbmgd` / `acmgd`** (`127.0.0.1:18766`).
-- **18 native `acad_*` tools & 2 live resources:** Layers, named blocks & layouts (`acad_list_blocks`), entity query/draw/modify, selection, AutoLISP, commands, zoom, and viewport PNG capture.
+- **20 native `acad_*` tools & 2 live resources:** Layers, named blocks & layouts (`acad_list_blocks`), entity query/draw/modify, selection, AutoLISP, commands, zoom, CSV point import, geometry takeoff, and viewport PNG capture.
 - Runs on plain **AutoCAD, Map 3D, Architecture, Mechanical, and Civil 3D (2022–2024)** with the same read-only, `dryRun`, and `INSUNITS`/`EN↔NE` safety layers.
 
 ---
