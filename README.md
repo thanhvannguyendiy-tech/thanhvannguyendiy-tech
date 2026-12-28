@@ -25,6 +25,7 @@ Local-first MCP server & in-process `.NET Framework 4.8` bridge for **Autodesk C
 
 [![Release](https://img.shields.io/badge/Release-v1.1.0-e11d48)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/releases/tag/v1.1.0)
 [![CI](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/thanhvannguyendiy-tech/autocad-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/thanhvannguyendiy-tech/autocad-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/thanhvannguyendiy-tech/autocad-mcp-server/blob/main/LICENSE)
 
 Lightweight pure-AutoCAD MCP server & `.NET Framework 4.8` bridge referencing only **`accoremgd` / `acdbmgd` / `acmgd`** (`127.0.0.1:18766`).
